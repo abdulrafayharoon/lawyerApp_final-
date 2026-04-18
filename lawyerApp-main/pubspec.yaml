@@ -1,0 +1,88 @@
+name: lawyer_app
+description: "AI Powered Legal Analysis App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+  iconify_flutter: ^0.0.5
+  table_calendar: ^3.2.0
+  percent_indicator: ^4.2.5
+  flutter_spinkit: ^5.2.2
+
+  # State
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.3
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+
+  # Networking (keep latest)
+  http: ^1.6.0
+
+  # Files
+  file_picker: ^10.3.10
+  path: ^1.9.0
+  image_picker: ^1.2.1
+
+  # Gemini AI
+  google_generative_ai: ^0.4.7
+
+  # ✅ PDF Text Extraction (NO http conflict)
+  syncfusion_flutter_pdf: ^32.2.4
+
+  # ✅ DOCX Text Extraction
+  docx_to_text: ^1.0.1
+
+  # ✅ OCR
+  google_mlkit_text_recognition: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/87c67a7ea3574dbe1ebaef76d5ef1be8209105fa.png
+    - assets/images/lawyer.png
+    - assets/images/illustration.png
+    - assets/images/client.png
+    - assets/images/profile.png
+    - assets/icons/amazon.png
+    - assets/icons/facebook.png
+    - assets/icons/google.png
+    - assets/icons/twitter.png
+    - assets/icons/home.png
+    - assets/icons/event.png
+    - assets/icons/capture.png
+    - assets/icons/profile.png
+    - assets/icons/user.png
+
+  fonts:
+    - family: Julius Sans One
+      fonts:
+        - asset: assets/fonts/JuliusSansOne-Regular.ttf
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-Italic.ttf
+          style: italic
